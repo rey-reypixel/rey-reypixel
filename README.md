@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1500&color=B388FF&center=true&vCenter=true&width=700&lines=run+pixel_doodle.exe+%F0%9F%91%BE;build+ML+eval+pipelines+%7C+tinker+with+LLMs+on+the+side+%7C+patent+the+chaos;Mercor+%7C+%7C+2+patents+pending;status%3A+blooming%2C+intentionally.+%F0%9F%94%AE" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1500&color=B388FF&center=true&vCenter=true&width=750&height=60&lines=run+pixel_doodle.exe+%F0%9F%91%BE;build+ML+eval+pipelines;tinker+with+LLMs+%7C+patent+the+chaos;Mercor+%7C+%7C+2+patents+pending;status%3A+blooming%2C+intentionally.+%F0%9F%94%AE" alt="Typing SVG">
 </p>
 
 <p align="center">
