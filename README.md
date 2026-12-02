@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=40&pause=1000&color=E052E0&center=true&vCenter=true&width=500&height=60&lines=%F0%9F%8C%B9+Rey-Rey+%F0%9F%8C%B9&repeat=false" alt="Rey-Rey">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=40&pause=1000&color=E052E0&center=true&vCenter=true&width=500&height=60&lines=%E2%9C%A8Rey-Rey%E2%9C%A8&repeat=false" alt="Rey-Rey">
 </p>
 
 <p align="center">
